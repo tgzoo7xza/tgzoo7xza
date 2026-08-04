@@ -1,35 +1,34 @@
-# Hi there, I'm Tam Thanadilokchai krutpum👋
+# 🚀 Hi, I'm Tam 👋
 
-### 👨‍💻 About Me
-- 🚀 Deeply interested in **Full-Stack Web Development**
-- 🛠️ Currently building cool projects with **Next.js**
+### 💻 Full-Stack & Mobile Developer | 📊 ML & Data Science Enthusiast
 
----
-
-### 🛠️ Tech Stack & Tools
-
-**Frontend & Mobile**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+สวัสดีครับ ผมชื่อ นาย ธนดิลกชัย ครุฑพุ่ม หรือเรียกสั้น ๆ ว่า แต้มครับ ปัจจุบันกำลังศึกษาระดับปริญญาตรี สาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏพระนคร ผมมีความสนใจในการพัฒนาเว็บไซต์ทั้งฝั่ง Front-end และ Back-end ผมพร้อมเปิดรับความคิดเห็นของทุกคน พร้อมเรียนรู้จากประสบการณ์ใหม่ ๆ สามารถปรับตัวให้เข้ากับการทำงานร่วมกับผู้อื่นได้ดี และหวังว่าการฝึกงานครั้งนี้จะทำให้ผมพัฒนาตัวได้อีกขั้นนึงครับ
 
 
-**Backend & Database**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+## 🛠️ Tech Stack & Tools
 
-
-**Data Science & Machine Learning**
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Frontend & Web** | `Next.js` `Vue.js` `HTML5` `CSS3` `JavaScript` `TypeScript` |
+| **Backend & Database** | `Node.js` `Supabase` `SQL` |
+| **Tools & Others** | `Git` `GitHub` `VS Code` `Figma` |
 
 ---
 
-### 📫 Connect with Me
-- ✉️ **Email:** [tgzoo7xza@gmail.com]
+## 📈 GitHub Stats
 
-> *"Data is the new oil, but code is the engine that runs it."*
+<div align="center">
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=[YOUR_GITHUB_USERNAME]&show_icons=true&theme=tokyonight&include_all_commits=true" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_GITHUB_USERNAME]&layout=compact&theme=tokyonight" />
+</div>
+
+---
+
+## 📫 How to Reach Me
+
+* **Email:** [tgzoo7xza@gmail.com]
+* **Portfolio Website:** [https://my-portfolio-omega-one-43.vercel.app/]
+
+---
+
+> *"Continuous learning is the key to unlocking potential."* 🚀
