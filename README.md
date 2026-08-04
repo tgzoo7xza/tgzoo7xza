@@ -20,6 +20,3 @@
 * **Email:** [tgzoo7xza@gmail.com]
 * **Portfolio Website:** [https://my-portfolio-omega-one-43.vercel.app/]
 
----
-
-> *"Continuous learning is the key to unlocking potential."* 🚀
