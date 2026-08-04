@@ -29,19 +29,7 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="Phanukon's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
 ### 📫 Connect with Me
-- ✉️ **Email:** [Your Email Address]
+- ✉️ **Email:** [tgzoo7xza@gmail.com]
 
 > *"Data is the new oil, but code is the engine that runs it."*
