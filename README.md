@@ -11,7 +11,7 @@
 | :--- | :--- |
 | **Frontend & Web** | `Next.js` `Vue.js` `HTML5` `CSS3` `JavaScript` `TypeScript` |
 | **Backend & Database** | `Node.js` `Supabase` `SQL` |
-| **Tools & Others** | `Git` `GitHub` `VS Code` `Figma` |
+| **Tools & Others** | `Git` `GitHub` `VS Code` `Figma`  `vercel` |
 
 ---
 
