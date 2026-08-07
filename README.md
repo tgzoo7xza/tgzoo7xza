@@ -10,7 +10,7 @@
 | Category | Technologies & Tools |
 | :--- | :--- |
 | **Frontend & Web** | `Next.js` `Vue.js` `HTML5` `CSS3` `JavaScript` `TypeScript` |
-| **Backend & Database** | `Node.js` `Supabase` `SQL` |
+| **Backend & Database** | `Node.js` `Supabase` `MYSQL` `XAMPP` |
 | **Tools & Others** | `Git` `GitHub` `VS Code` `Figma`  `vercel` |
 
 ---
