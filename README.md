@@ -9,8 +9,9 @@
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Frontend & Web** | `Next.js` `Vue.js` `HTML5` `CSS3` `JavaScript` `TypeScript` |
-| **Backend & Database** | `Node.js` `Supabase` `MYSQL` `XAMPP` |
+| **Frontend & FrameWork** | `Next.js` `Vue.js` `HTML5` `CSS3` `JavaScript` `TypeScript` `Angular` |
+| **Backend** | `Node.js` `MYSQL` `.Net` `c#` `postgresql` |
+| **DataBase** | `DBeaver` `Supabase` `MYSQL` `XAMPP` |
 | **Tools & Others** | `Git` `GitHub` `VS Code` `Figma`  `vercel` |
 
 ---
